@@ -1,0 +1,1 @@
+export const categories = ["All", "Audio", "Accessories", "Home", "Tech", "Fashion"];
