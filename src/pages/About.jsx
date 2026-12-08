@@ -1,0 +1,3 @@
+export default function About() {
+  return <main className="about-page"><span className="eyebrow">OUR APPROACH</span><h1>Simple choices.<br /><em>Thoughtful living.</em></h1><p>Northstar is a sample e-commerce catalog created as a web development capstone. It demonstrates a modular React frontend, client-side routing, reusable components, and an Express REST API.</p><div className="about-stats"><div><strong>06</strong><span>Sample products</span></div><div><strong>05</strong><span>Categories</span></div><div><strong>01</strong><span>Simple API</span></div></div></main>;
+}
